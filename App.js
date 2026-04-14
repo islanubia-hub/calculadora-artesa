@@ -27,7 +27,7 @@ export default function App() {
         <View style={styles.card}>
           <Text style={styles.emoji}>🐥</Text>
           <Text style={styles.titulo}>Calculadora Artesã</Text>
-          <Text style={styles.subtitulo}>Precifique seu trabalho com carinho</Text>
+          <Text style={styles.subtitulo}>Patinho, valorize sua arte!</Text>
 
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Custo do Material (R$)</Text>
